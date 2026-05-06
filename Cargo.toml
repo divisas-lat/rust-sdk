@@ -1,0 +1,17 @@
+[package]
+name = "divisas_lat"
+version = "1.0.0"
+edition = "2021"
+description = "Official Rust SDK for Divisas.lat - High-performance exchange rates from Central Banks across Latin America"
+license = "MIT"
+repository = "https://github.com/divisas-lat/rust-sdk"
+homepage = "https://divisas.lat"
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+
+[dev-dependencies]
+tokio = { version = "1.40", features = ["macros", "rt-multi-thread"] }
